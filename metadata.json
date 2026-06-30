@@ -1,0 +1,6 @@
+{
+  "name": "Controle de Produção de Queijos",
+  "description": "Aplicativo para gestão de queijaria artesanal com controle de produção de lotes, rendimento diário de leite, cadastro de clientes e estoque mínimo com alertas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
